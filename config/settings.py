@@ -81,7 +81,7 @@ DATABASES = DATABASES = {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': 'taskdb',
         'USER': 'postgres',
-        'PASSWORD': 'barsha1234',
+        'PASSWORD': 'your_password',
         'HOST': '127.0.0.1',
         'PORT': '5432',
     }
